@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:03:55-08:00",
+  "updated": "2026-12-07T06:48:48-08:00",
   "timezone": "America/Los_Angeles",
   "items": [
     {
@@ -20,6 +20,15 @@
       "allDay": true,
       "address": "4800 Magnolia Avenue, Riverside, CA",
       "description": "<p><strong>QUALIFYING SWIMMERS ONLY</strong></p><p><br></p><p>This is a championship meet. If your swimmer qualifies, attendance is <strong>MANDATORY</strong>.&nbsp;</p><p><br></p><p><strong>Bonus Events</strong>:  All Bonus events must be National BB or faster – NO NTs.  </p><p>● One qualifying event may enter 2 Bonus events totaling = 3 events. </p><p>● Two qualifying events may enter 1 Bonus events totaling = 3 events </p><p>● Three qualifying events may enter 1 Bonus events totaling = 4 events </p><p>● Four or more qualifying events, no bonus events are allowed. </p><p>● The bonus events chosen must be 200 yards or shorter.  </p>"
+    },
+    {
+      "id": "meet-hEBQhxybQCyPq3R9B-D8RygD5RP79N65sy7",
+      "kind": "meet",
+      "title": "Last Ditch 2026 CA SCS/RAA WAG",
+      "start": "2026-12-11T00:00:00-08:00",
+      "end": "2026-12-14T23:59:59-08:00",
+      "allDay": true,
+      "address": "4800 Magnolia Avenue, Riverside, CA"
     },
     {
       "id": "meet-ywsNGSbL5mx8bqrG6-ScE4vP6tY2QxX2Rgd",
