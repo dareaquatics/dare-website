@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:28:11-08:00",
+  "updated": "2026-12-27T21:06:18-08:00",
   "timezone": "America/Los_Angeles",
   "items": [
     {
@@ -37,7 +37,7 @@
           ],
           "start": "16:00",
           "end": "17:00",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         }
       ]
     },
@@ -57,7 +57,7 @@
           "end": "18:00",
           "place": "Granada Pool",
           "address": "2233 Whitney Drive, Alhambra, CA 91803",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         }
       ]
     },
@@ -77,7 +77,7 @@
           "end": "19:00",
           "place": "Granada Pool",
           "address": "2233 Whitney Drive, Alhambra, CA 91803",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         }
       ]
     },
@@ -97,7 +97,7 @@
           "end": "19:00",
           "place": "Granada Pool",
           "address": "2233 Whitney Drive, Alhambra, CA 91803",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         }
       ]
     },
@@ -117,7 +117,7 @@
           "end": "17:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         }
       ]
     },
@@ -137,7 +137,7 @@
           "end": "17:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -147,7 +147,7 @@
           "end": "09:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     },
@@ -167,7 +167,7 @@
           "end": "19:00",
           "place": "Granada Pool",
           "address": "2233 Whitney Drive, Alhambra, CA 91803",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -177,7 +177,7 @@
           "end": "21:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     },
@@ -197,7 +197,7 @@
           "end": "19:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -207,7 +207,7 @@
           "end": "09:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     },
@@ -227,7 +227,7 @@
           "end": "19:00",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -237,7 +237,7 @@
           "end": "20:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     },
@@ -257,7 +257,7 @@
           "end": "17:30",
           "place": "Granada Pool",
           "address": "2233 Whitney Drive, Alhambra, CA 91803",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -267,7 +267,7 @@
           "end": "08:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     },
@@ -287,7 +287,7 @@
           "end": "19:00",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -297,7 +297,7 @@
           "end": "08:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     },
@@ -317,7 +317,7 @@
           "end": "19:00",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-21"
+          "from": "2026-12-28"
         },
         {
           "days": [
@@ -327,7 +327,7 @@
           "end": "08:30",
           "place": "Alhambra Park Pool",
           "address": "500 North Palm Avenue, Alhambra, CA 91801",
-          "from": "2026-12-26"
+          "from": "2027-01-02"
         }
       ]
     }
